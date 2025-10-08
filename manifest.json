@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Fiverr Auto Refresher",
+  "version": "1.0",
+  "description": "Keeps Fiverr seller profile active by auto-refreshing every 5 minutes.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": ["https://www.fiverr.com/*"]
+}
