@@ -1,11 +1,21 @@
 {
   "manifest_version": 3,
   "name": "Fiverr Auto Refresher",
-  "version": "1.0",
-  "description": "Keeps Fiverr seller profile active by auto-refreshing every 5 minutes.",
-  "permissions": ["tabs"],
+  "version": "1.2",
+  "description": "Keeps Fiverr seller profile active and tracks refresh count.",
+  "permissions": ["tabs", "storage", "alarms"]
+,
   "background": {
     "service_worker": "background.js"
   },
-  "host_permissions": ["https://www.fiverr.com/*"]
+  "host_permissions": ["https://www.fiverr.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Fiverr Refresher"
+  }
 }
